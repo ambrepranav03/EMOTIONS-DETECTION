@@ -1,0 +1,28 @@
+# VoxSense AI – Core Dependencies (Windows 11 / Python 3.10 - 3.12 Compatible)
+# Tip: For NVIDIA CUDA GPU acceleration, install the CUDA build of PyTorch from https://pytorch.org/get-started/locally/
+
+# Deep Learning & Pretrained Speech Transformers
+torch>=2.2.0
+transformers>=4.44.0
+safetensors>=0.4.3
+accelerate>=0.33.0
+
+# Audio Processing & Digital Signal Processing
+librosa>=0.10.2
+soundfile>=0.12.1
+scipy>=1.11.0
+numpy>=1.26.0,<2.3.0
+
+# Machine Learning & Evaluation
+scikit-learn>=1.4.0
+joblib>=1.3.2
+pandas>=2.1.0
+
+# Premium Interactive Dashboard UI
+streamlit>=1.40.0
+plotly>=5.22.0
+
+# Executive PDF & Chart Reporting
+reportlab>=4.2.0
+matplotlib>=3.8.0
+pillow>=10.2.0

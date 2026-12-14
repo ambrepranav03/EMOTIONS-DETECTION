@@ -1,0 +1,11 @@
+﻿.venv/
+__pycache__/
+*.py[cod]
+.DS_Store
+Thumbs.db
+data/*/
+!data/README.md
+models/*.pt
+models/*.joblib
+models/wav2vec2_ser/
+models/evaluation/
